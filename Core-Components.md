@@ -1,5 +1,3 @@
-## Core Components
-
 ### Consul: Service Discovery and Distributed Configuration
 
 Consul serves as the backbone of our microservice architecture, providing:
