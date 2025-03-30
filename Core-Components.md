@@ -1,7 +1,3 @@
-## Overview
-
-This document provides step-by-step instructions for setting up and using the microservice architecture template. The template implements a robust, scalable microservice-based application infrastructure using modern technologies for containerization, service discovery, API gateway, monitoring, and more.
-
 ## Core Components
 
 ### Consul: Service Discovery and Distributed Configuration
