@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Microservices Architecture Template</h1>
 <p>Welcome to the project wiki! This wiki contains detailed documentation for the microservices architecture template.</p>
 <h2>Overview</h2>
 <p>This template provides a robust foundation for building scalable applications with a microservices architecture. It leverages modern technologies for containerization, service discovery, message queuing, secret management, service communication, monitoring, and more.</p>
