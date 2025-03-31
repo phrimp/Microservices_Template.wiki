@@ -35,6 +35,7 @@ This Wiki is organized into the following sections:
 - [[Adding Services](../../wiki/Adding-Services)](Adding-Services) - How to add microservices to the architecture
 - [[Service Registration](../../wiki/Service-Registration)](Service-Registration) - Methods for registering services with Consul
 - [[Service Routing](../../wiki/Service-Routing)](Service-Routing) - Configuring Traefik for routing to services
+- [[Service Communication](../../wiki/Service-Communication)](Service-Communication) - Service to Service communication options
 
 ### Advanced Topics
 
