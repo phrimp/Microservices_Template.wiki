@@ -26,7 +26,7 @@ This Wiki is organized into the following sections:
 
 ### Core Documentation
 
-- [[Architecture Overview](../../wiki/Architecture-Overview)](Architecture-Overview) - Detailed explanation of the architecture design
+- [[Architecture Overview](../../../wiki/Architecture-Overview)](Architecture-Overview) - Detailed explanation of the architecture design
 - [[Core Components](../../wiki/Core-Components)](Core-Components) - Information about Consul, Traefik, and Vault
 - [[Detailed Setup](../../wiki/Detailed-Setup)](Detailed-Setup) - Step-by-step setup instructions
 
